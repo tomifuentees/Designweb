@@ -2,9 +2,9 @@
  "meta": {
   "titulo": "Catálogo de tipografías — frontend-design-kit",
   "idioma": "es-AR",
-  "actualizado": "2026-11-23",
+  "actualizado": "2026-11-30",
   "zona_horaria": "America/Argentina/Salta",
-  "total": 122,
+  "total": 123,
   "objetivo": "Ayudar a agentes de código a elegir tipografías con oficio, evitando los defaults genéricos de IA (Inter, Poppins, Montserrat + gradiente violeta).",
   "categorias": {
    "sans-grotesk": "Sans grotesk / neo-grotesk",
@@ -16,7 +16,7 @@
    "variable": "Variables (fichas específicas)"
   },
   "minado_repos": "20 fuentes de Google Fonts sumadas el 2026-11-20 para las parejas 29–42 de pairings.md (datos de diseñador, ejes y popularidad del dataset de ui-ux-pro-max-skill, MIT). Ver ../recursos/minado-repos.md",
-  "novedades": "2026-11-23: CoFo Friend (Contrast Foundry, 18/11/2026). Ver ../novedades/2026-11-23.md"
+  "novedades": "2026-11-23: CoFo Friend (Contrast Foundry, 18/11/2026). Ver ../novedades/2026-11-23.md | 2026-11-30: Rivett Mono (Narrow Type, 26/11/2026). Ver ../novedades/2026-11-30.md"
  },
  "fuentes": [
   {
@@ -2976,6 +2976,36 @@
     "https://d1s1.com/studio/Contrast%20Foundry/cofo-friend-Is-it-the-curves-or-are-we-just-getting-along"
    ],
    "agregada": "2026-11-23"
+  },
+  {
+   "id": "rivett-mono",
+   "nombre": "Rivett Mono",
+   "categoria": "mono",
+   "foundry": "Narrow Type",
+   "disenador": "Andrej Ševčík",
+   "licencia": "comercial",
+   "licencia_detalle": "Licencia comercial de Narrow Type (hay trials). Confirmar términos y precio en la foundry.",
+   "precio_aprox": null,
+   "link_oficial": "https://narrowtype.com/fonts/rivett-mono/",
+   "link_uso_real": null,
+   "uso_real_nota": null,
+   "estilo": "Mono hermana de Rivett Grotesk, de raíz DIN y rotulación de patentes: cortes en ángulo, descendentes quebradas en g e y, puntos sobredimensionados, trampas de tinta y cero con punto. Precisa, con un guiño.",
+   "mejor_uso": [
+    "dashboard",
+    "tablas",
+    "código",
+    "devtools"
+   ],
+   "pesos": "8 pesos verticales (100–800) que calzan peso por peso con Rivett Grotesk, más variable. OTF, TTF, WOFF, WOFF2. Cifras científicas, fracciones, números en círculo, flechas y alternativas.",
+   "variable": true,
+   "pareja_recomendada": "Rivett Grotesk (misma foundry)",
+   "snippet_import": "/* Comprá la licencia web en Narrow Type y autohospedá el WOFF2 oficial. */\n@font-face {\n  font-family: \"Rivett Mono\";\n  src: url(\"/fonts/rivett-mono-variable.woff2\") format(\"woff2\");\n  font-weight: 100 800;\n  font-style: normal;\n  font-display: swap;\n}",
+   "notas": "Lanzada el 26/11/2026 (The Font News, 26/11/2026). Pensada para código, datos, tablas e interfaces: grotesk para el texto y mono para cifras, labels y metadatos, con los mismos pesos.",
+   "fuente_novedad": [
+    "https://www.thefontnews.com/archive",
+    "https://narrowtype.com/fonts/rivett-mono/"
+   ],
+   "agregada": "2026-11-30"
   }
  ],
  "parejas_extra": [

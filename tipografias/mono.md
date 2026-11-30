@@ -1,6 +1,6 @@
 # Monoespaciadas
 
-10 familias en esta categoría. Catálogo armado en noviembre 2026 para el repo de diseño frontend. Solo se incluyen datos verificados (links oficiales que resolvieron, o —en el caso de Sharp Type— la URL canónica de la foundry, que respondió 429 por un challenge de bot, no 404).
+12 familias en esta categoría. Catálogo armado en noviembre 2026 para el repo de diseño frontend. Solo se incluyen datos verificados (links oficiales que resolvieron, o —en el caso de Sharp Type— la URL canónica de la foundry, que respondió 429 por un challenge de bot, no 404).
 
 En 2026 la mono dejó de ser solo para código: es voz de marca en devtools, IA, data y labels. Geist Mono y JetBrains Mono son excelentes y, por eso mismo, empiezan a saturar el rubro. IBM Plex Mono, Commit Mono, Berkeley Mono (de pago, con licencia exigente) o una indie como Necto / Departure dan más carácter.
 
@@ -258,3 +258,30 @@ Snippet de import:
 /* font-family: "Fira Code", monospace; */
 ```
 
+## Sumada el 30 de noviembre de 2026
+
+## 12. Rivett Mono
+
+- **Foundry:** Narrow Type
+- **Diseño:** Andrej Ševčík
+- **Licencia:** Comercial. Licencia de Narrow Type (hay trials); confirmar términos y precio en la foundry.
+- **Link oficial:** https://narrowtype.com/fonts/rivett-mono/
+- **Estilo / personalidad:** Mono hermana de Rivett Grotesk, que sale de la rotulación DIN y de las patentes: cortes en ángulo, descendentes quebradas en g e y, puntos de i y j sobredimensionados, trampas de tinta y cero con punto para no confundirlo con la O. Precisa, con un guiño.
+- **Mejor uso:** Dashboard / UI, Tablas y datos, Código, Tech / devtools
+- **Pesos / ejes:** 8 pesos verticales, de 100 a 800, que calzan peso por peso con Rivett Grotesk, más un variable. OTF, TTF, WOFF y WOFF2. Trae cifras científicas, fracciones, números en círculo, flechas y alternativas (r, g de dos pisos, u, y, J, R, Q, K).
+- **Variable:** Sí
+- **Pareja recomendada:** Rivett Grotesk (misma foundry) para titulares y cuerpo
+- **Nota:** Lanzada el 26 de noviembre de 2026 ([The Font News](https://www.thefontnews.com/archive)). Sumada en la [novedad del 30/11/2026](../novedades/2026-11-30.md). Sirve cuando cifras, labels y metadatos tienen que alinear en columna sin cambiar de voz respecto de los titulares: grotesk para el texto, mono para números y etiquetas, con los mismos pesos.
+
+Snippet de import:
+
+```html
+/* Comprá la licencia web en Narrow Type y autohospedá el WOFF2 oficial. */
+@font-face {
+  font-family: "Rivett Mono";
+  src: url("/fonts/rivett-mono-variable.woff2") format("woff2");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+```

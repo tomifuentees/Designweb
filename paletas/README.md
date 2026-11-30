@@ -57,4 +57,16 @@ Si `accent` no llega a 4.5:1 como texto sobre el fondo (pasa seguido con amarill
 4. No presentes índigo, violeta ni un degradé `#667eea → #764ba2` (o `from-indigo-500 to-purple-600`) como primera opción, salvo que el brief lo pida de forma explícita.
 5. Si el usuario ya tiene un color de marca, no lo reemplaces: construí una rampa de roles alrededor (herramientas en [herramientas.md](./herramientas.md), empezando por el picker OKLCH de Evil Martians o por Radix Colors).
 
+## Claro y oscuro con `light-dark()`
+
+Las fichas traen los tokens en dos bloques (`:root` y `.dark`). Desde el 13 de noviembre de 2026, `light-dark()` es Baseline amplio (Chrome y Edge 123, Firefox 120, Safari 17.5, según [webstatus.dev](https://webstatus.dev/features/light-dark)), así que se puede escribir cada rol una sola vez. Lo que sigue sale de [*Using light-dark() without getting caught out*](https://css-tricks.com/using-light-dark-without-getting-caught-out/) (Geoff Graham, CSS-Tricks, 27/11/2026), que retoma el [artículo de Martin Underhill](https://www.tempertemper.net/blog/using-light-dark-without-getting-caught-out) (tempertemper, 28/09/2026). La forma de llevarlo a los tokens del kit es propia.
+
+1. **Sin `color-scheme` no hace nada.** `light-dark()` elige según el esquema del elemento: declarás `:root { color-scheme: light dark; }` para seguir al sistema y, si el proyecto tiene un selector manual, `.dark { color-scheme: dark; }` y `.light { color-scheme: light; }`. Como también cambia los controles nativos y la barra de scroll, ganás consistencia gratis.
+2. **Un token por rol, no por dirección.** Pasá cada par de la ficha a un solo rol: `--bg: light-dark(#f6f7f2, #0c0e0a);` (lima mercurio). El artículo propone tokens `--light-dark` y `--dark-light`; en el kit seguimos con nombres de rol (`bg`, `surface`, `text`, `accent`) para que un agente no tenga que adivinar cuál va arriba.
+3. **El fallback de una línea no funciona con variables.** El truco del artículo (`color: black;` y abajo `color: light-dark(black, white);`) sirve en declaraciones directas. Si `light-dark()` vive dentro de una custom property, un navegador que no la entiende invalida la propiedad cuando la usa y no vuelve a la línea anterior. Con los tokens del kit, dejá los bloques `:root` / `.dark` como base y poné la versión con `light-dark()` dentro de `@supports (color: light-dark(#000, #fff)) { … }`.
+4. **El ahorro es de mantenimiento, no de peso.** En CSS-Tricks, el CSS con media queries pesaba 7,2 % más minificado, 4,0 % más con gzip y 1,4 % más con Brotli que la versión con `light-dark()`.
+5. **El contraste se sigue midiendo por modo.** Cambiar la sintaxis no cambia los números de la ficha: el acento en oscuro sigue siendo otro valor (ver el punto 5 de "Cómo elegir una paleta").
+
+Sumado en la [novedad del 30/11/2026](../novedades/2026-11-30.md).
+
 La vigencia es una foto del 19 de noviembre de 2026. Un acento “distinto” hoy puede ser el cliché de mañana: el cream + terracota pastel ya está en esa frontera.

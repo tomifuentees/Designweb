@@ -2,7 +2,7 @@
 
 Estante de galerías, sitios de referencia, cuentas de X y newsletters, armado el 19 de noviembre de 2026 (zona America/Argentina/Salta). El objetivo no es un moodboard infinito: es que un agente (o vos, con apuro) abra **un** referente con un porqué, no 40 screenshots de Dribbble, y que ese porqué se pueda cruzar con un estilo de [`../estilos/`](../estilos/README.md).
 
-Hay **22 galerías** con URL verificada, **55 sitios** de referencia agrupados por slug de estilo, **32 cuentas de X** cuya existencia se confirmó con la API, y **8 newsletters**. El índice machine-readable está en [`inspiracion.json`](./inspiracion.json).
+Hay **23 galerías** con URL verificada, **55 sitios** de referencia agrupados por slug de estilo, **32 cuentas de X** cuya existencia se confirmó con la API, y **8 newsletters**. El índice machine-readable está en [`inspiracion.json`](./inspiracion.json).
 
 ## Qué hay acá
 

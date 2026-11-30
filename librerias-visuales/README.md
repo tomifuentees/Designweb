@@ -4,7 +4,7 @@ Catálogo de sitios en la línea de [Cult UI](https://www.cult-ui.com/): librer�
 
 El objetivo no es tener 40 kits instalados. Es poder elegir **una** pieza con oficio —un dock, un fondo, un hero, un input de chat— en lugar de dejar que un agente apile el glow de Aceternity, el marquee de Magic UI y el Aurora de React Bits en la misma vista. Eso es, hoy, una de las firmas más reconocibles de UI genérica de IA. Se lee junto a [`../anti-patrones/`](../anti-patrones/README.md), [`../tokens/`](../tokens/README.md) y [`../componentes/`](../componentes/README.md).
 
-Hay **40 sitios**. **8** ya estaban fichados (a nivel librería) en `componentes/`; acá se retoman en breve, con más detalle de instalación y con 3–5 piezas curadas y URL verificada. **32** son nuevos en el kit (React Bits ya estaba solo en [`../recursos/repos-referencia.md`](../recursos/repos-referencia.md)). Las estrellas, el SPDX y el último push salen de la API de GitHub el 19 de noviembre de 2026. Los horarios de push están convertidos a America/Argentina/Salta (UTC−3). Las URLs de cada sitio y de las piezas curadas resolvieron `GET 200` en esa misma pasada, salvo donde se indica lo contrario.
+Hay **41 sitios**. **8** ya estaban fichados (a nivel librería) en `componentes/`; acá se retoman en breve, con más detalle de instalación y con 3–5 piezas curadas y URL verificada. **33** son nuevos en el kit (UI Moments entró el 30 de noviembre de 2026, ver [`../novedades/2026-11-30.md`](../novedades/2026-11-30.md)) (React Bits ya estaba solo en [`../recursos/repos-referencia.md`](../recursos/repos-referencia.md)). Las estrellas, el SPDX y el último push salen de la API de GitHub el 19 de noviembre de 2026. Los horarios de push están convertidos a America/Argentina/Salta (UTC−3). Las URLs de cada sitio y de las piezas curadas resolvieron `GET 200` en esa misma pasada, salvo donde se indica lo contrario.
 
 No se copia código de licencias no permisivas: se linkea. Antes de un uso comercial, hay que releer los términos de la pieza (sobre todo Pro, Commons Clause y registries sin SPDX).
 
@@ -249,6 +249,16 @@ Kits copy-paste de UI animada, el grupo más cercano a Cult UI. Los cinco primer
 - **Cuándo no:** copiar piezas Pro o asumir que todo es MIT.
 - **Piezas curadas:** [Home / catálogo](https://ui.unlumen.com/).
 - **Nota:** El único repo público claro el 19/11/2026 es el de documentación (82 estrellas). El catálogo vive en el sitio.
+
+### UI Moments · **nueva en el kit**
+
+- **Oficial:** [guanmo-ai.github.io/ui-moments](https://guanmo-ai.github.io/ui-moments/) · Repo: [guanmo-ai/ui-moments](https://github.com/guanmo-ai/ui-moments) (310 estrellas y 40 forks el 30/11/2026, MIT para el código del proyecto; el código y las fuentes de terceros conservan su licencia, ver `CREDITS.md`). Creado el 26 de noviembre de 2026, 06:44; último push: 28 de noviembre de 2026, 04:20 (America/Argentina/Salta).
+- **Stack:** HTML, CSS y JS sueltos para los controles originales; los loaders exportan HTML o JSX; los ejemplos de componentes se arman sobre librerías open source.
+- **Instalación:** No hay CLI. Cada tarjeta tiene **Copy prompt** (link, archivo fuente exacto e instrucciones locales); algunos controles se bajan como HTML autónomo que funciona offline.
+- **Cuándo usarlo:** buscar una microinteracción con física o feedback que no sea la de siempre (un switch, un dial, un "mantener para confirmar", un botón de copiar) y llevarla a los tokens del proyecto.
+- **Cuándo no:** pegar varias en la misma vista; usar un control con física donde va un input nativo accesible; asumir MIT para los ejemplos que vienen de otras librerías.
+- **Piezas curadas:** [Galería de controles](https://guanmo-ai.github.io/ui-moments/gallery/originals/index.html) (Ink Switch, Detent Dial, Hold to Confirm, Odometer Stepper), [Gestos y física](https://guanmo-ai.github.io/ui-moments/gallery/originals/gestures.html), [Feedback de acciones](https://guanmo-ai.github.io/ui-moments/gallery/originals/actions.html), [Inputs de formulario](https://guanmo-ai.github.io/ui-moments/gallery/originals/inputs.html).
+- **Nota:** Mantenida por 观默 (Guanmo). La galería principal tiene 144 trabajos y 181 ejemplos más en "Other", según el README. Antes de usar una pieza, revisá teclado, foco y `prefers-reduced-motion` con [`../animaciones/accesibilidad-performance.md`](../animaciones/accesibilidad-performance.md).
 
 ## Bloques y secciones
 

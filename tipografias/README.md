@@ -19,7 +19,7 @@ Esta carpeta es la primera pieza de un kit de diseño frontend. Las fichas está
 | [fonts.json](./fonts.json) | El mismo catálogo, legible por máquinas |
 | [fuentes-investigacion.md](./fuentes-investigacion.md) | Fuentes consultadas, con links |
 
-Hay **122 familias**. 78 son gratis (Google Fonts OFL, Fontshare FFL, GitHub, IBM, repos OFL). 44 son comerciales. 62 tienen corte variable. Las 20 de Google Fonts entraron el 20 de noviembre de 2026 para las parejas nuevas (ver [`../recursos/minado-repos.md`](../recursos/minado-repos.md)); CoFo Friend entró el 23 de noviembre de 2026 (ver [`../novedades/2026-11-23.md`](../novedades/2026-11-23.md)). Cada ficha trae foundry, licencia, link oficial verificado, estilo, usos, pesos, una pareja recomendada y un snippet de import. Si encontramos un sitio real que la usa, también está anotado.
+Hay **123 familias**. 78 son gratis (Google Fonts OFL, Fontshare FFL, GitHub, IBM, repos OFL). 45 son comerciales. 63 tienen corte variable. Las 20 de Google Fonts entraron el 20 de noviembre de 2026 para las parejas nuevas (ver [`../recursos/minado-repos.md`](../recursos/minado-repos.md)); CoFo Friend entró el 23 de noviembre de 2026 (ver [`../novedades/2026-11-23.md`](../novedades/2026-11-23.md)). Rivett Mono entró el 30 de noviembre de 2026 (ver [`../novedades/2026-11-30.md`](../novedades/2026-11-30.md)). Cada ficha trae foundry, licencia, link oficial verificado, estilo, usos, pesos, una pareja recomendada y un snippet de import. Si encontramos un sitio real que la usa, también está anotado.
 
 ## Cómo elegir una tipografía
 
@@ -68,7 +68,7 @@ Estas caras no están "prohibidas". Varias son excelentes. El problema es usarla
 
 ## Índice de familias
 
-Las 122 fichas, en orden alfabético, con su categoría y tipo de licencia.
+Las 123 fichas, en orden alfabético, con su categoría y tipo de licencia.
 
 | Familia | Categoría | Licencia | Oficial |
 |---|---|---|---|
@@ -168,6 +168,7 @@ Las 122 fichas, en orden alfabético, con su categoría y tipo de licencia.
 | Public Sans | sans-grotesk | Gratis | https://fonts.google.com/specimen/Public+Sans |
 | Reckless | serif-display | Comercial | https://displaay.net/typeface/reckless/ |
 | Recursive | variable | Gratis | https://fonts.google.com/specimen/Recursive |
+| Rivett Mono | mono | Comercial | https://narrowtype.com/fonts/rivett-mono/ |
 | Roboto Flex | variable | Gratis | https://fonts.google.com/specimen/Roboto+Flex |
 | Roobert | sans-grotesk | Comercial | https://displaay.net/typeface/roobert/ |
 | Satoshi | sans-geometrica | Gratis | https://www.fontshare.com/fonts/satoshi |

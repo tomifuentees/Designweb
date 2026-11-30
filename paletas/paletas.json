@@ -2,7 +2,7 @@
   "meta": {
     "titulo": "Catálogo de paletas con tokens de rol — frontend-design-kit",
     "idioma": "es-AR",
-    "actualizado": "2026-11-20",
+    "actualizado": "2026-11-30",
     "zona_horaria": "America/Argentina/Salta",
     "total": 41,
     "objetivo": "Dar paletas con roles (bg, surface, border, text, muted, accent, accent-foreground, success, warn, danger) en claro y oscuro, con OKLCH + hex y notas de contraste, para que un agente no improvise un degradé índigo.",
@@ -10,7 +10,8 @@
     "contraste": "WCAG 2.1 contraste relativo y APCA-W3 (Lc). El cuerpo pide ≥4.5:1 y |Lc| alto (objetivo ≥75, mínimo documentado 60).",
     "fuente_estilos": "../estilos/estilos.json",
     "minado_repos": "Paletas 36–41: cuatro adaptadas de los temas de la skill theme-factory de anthropics/skills (Apache-2.0; se cambiaron fondos y se recalcularon roles y contraste) y dos propias para los estilos bauhaus y memphis. Ver ../recursos/minado-repos.md",
-    "aviso_crema": "19 de las 35 paletas originales tienen en claro un fondo cálido crema/beige (matiz OKLCH 50–100, croma ≥ 0.008). La skill de Anthropic e impeccable lo marcan como default de IA: usalas solo si el rubro es papel, materia o editorial (ver anti-patrones 'crema-por-reflejo'). Las paletas 36–41 no usan fondo crema."
+    "aviso_crema": "19 de las 35 paletas originales tienen en claro un fondo cálido crema/beige (matiz OKLCH 50–100, croma ≥ 0.008). La skill de Anthropic e impeccable lo marcan como default de IA: usalas solo si el rubro es papel, materia o editorial (ver anti-patrones 'crema-por-reflejo'). Las paletas 36–41 no usan fondo crema.",
+    "modo_oscuro_css": "light-dark() es Baseline amplio desde el 13/11/2026 (webstatus.dev). Requiere color-scheme (:root { color-scheme: light dark } y .dark { color-scheme: dark }). Con tokens en custom properties, el fallback de declarar antes un valor plano no funciona: dejá :root/.dark como base y envolvé la versión con light-dark() en @supports (color: light-dark(#000, #fff)). Ver README.md#claro-y-oscuro-con-light-dark y ../novedades/2026-11-30.md"
   },
   "paletas": [
     {
