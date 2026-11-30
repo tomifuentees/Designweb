@@ -2,7 +2,7 @@
 
 Lista de repos bien calificados, del mismo tipo que Designweb, para seguir alimentando el kit. **Ninguno de estos estaba ya en los JSON ni en el markdown del kit** (se cruzó por nombre y URL). Los números de estrellas, la fecha de último push y la licencia salen de la API de GitHub, consultada el **19 de noviembre de 2026, 10:45 hora de Salta (UTC-3)**. No están inventados.
 
-Hay **41 repos** agrupados abajo (el último, [diego3g/craft](#diego3gcraft), sumado el 23 de noviembre de 2026 con estrellas leídas ese día), y **27 candidatos se descartaron** porque ya estaban en Designweb.
+Hay **42 repos** agrupados abajo (los últimos, [diego3g/craft](#diego3gcraft), sumado el 23 de noviembre de 2026, y [jakubkrehel/outtrue](#jakubkrehelouttrue), sumado el 30 de noviembre de 2026, con estrellas leídas el día en que entraron), y **27 candidatos se descartaron** porque ya estaban en Designweb.
 
 El índice machine-readable está en [`repos-referencia.json`](./repos-referencia.json).
 
@@ -173,6 +173,16 @@ Ordenados por qué tan útil es su contenido para las carpetas del kit (no solo 
 - **Qué tiene:** Skills de diseño para agentes (Claude Code, Codex, Cursor, OpenCode, Gemini CLI): `craft-setup` escribe el brief en `DESIGN.md`, `craft` diseña pantallas con todos sus estados desde el design system, y `craft-critique`, `craft-explore`, `craft-states`, `craft-system` y `craft-sync` revisan, dan alternativas, listan estados faltantes y sincronizan. Trae una tabla de ruteo pegable para `AGENTS.md`.
 - **Qué tomar y a qué carpeta:** Comparar la tabla de ruteo y el paso de "estados faltantes" con la skill propia y con `ux/estados.md`; adoptar las paradas explícitas de aprobación en el modo nuevo. No instalarlo encima de la skill de Designweb. → `skills/, ux/, casos/`
 - **Nota:** Sumado en [novedades del 23/11/2026](../novedades/2026-11-23.md).
+
+### [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue)
+
+- **Estrellas:** 120 (30 nov 2026, GitHub API)
+- **Creado:** 24 nov 2026, 00:48 hora de Salta (UTC-3)
+- **Último push:** 29 nov 2026, 17:32 hora de Salta (UTC-3)
+- **Licencia:** MIT
+- **Qué tiene:** Reglas de [Oxlint](https://oxc.rs/) que mantienen el código dentro del design system, escritas para React y Tailwind v4 (las de imports, componentes y atributos sirven con cualquier forma de estilar). Cada error nombra el arreglo, así el agente y la persona lo corrigen en la misma pasada. Trae tres configs (`base` con 3 reglas, `recommended` con 15 y `all` con 24), por ejemplo `no-raw-values` (largos y colores hardcodeados), `semantic-tokens-only` (nada de `text-gray-900` fuera del sistema), `no-rebuilt-primitives` (un `<button>` crudo donde ya hay primitiva), `closed-variants`, `no-theme-overrides` (`dark:bg-gray-900` en el call site) e `icon-button-label`. `withBaseline` registra las violaciones actuales para que en un proyecto existente solo fallen las nuevas. Es de Jakub Krehel, autor de make-interfaces-feel-better.
+- **Qué tomar y a qué carpeta:** Es la versión que se puede automatizar de varias reglas que hoy el kit pide en prosa (tokens en vez de hex sueltos, un solo default por variante, botón de ícono con nombre accesible). Mapear sus reglas contra `anti-patrones/checklist-revision.md` y sumar a `skills/frontend-design/restyling.md` la sugerencia de correrlo con `withBaseline` al cerrar un restyling. No reemplaza la revisión visual. → `anti-patrones/, skills/, tokens/`
+- **Nota:** Sumado en [novedades del 30/11/2026](../novedades/2026-11-30.md). Paquete npm `outtrue` publicado el 24/11/2026 (versión 0.3.0 el 29/11/2026, según el registro de npm). Necesita Oxlint `>=1.92.0 <2`.
 
 ## Bibliotecas DESIGN.md
 

@@ -2,13 +2,13 @@
   "meta": {
     "titulo": "Catálogo de librerías visuales tipo Cult UI — frontend-design-kit",
     "idioma": "es-AR",
-    "actualizado": "2026-11-19",
+    "actualizado": "2026-11-30",
     "zona_horaria": "America/Argentina/Salta",
     "consulta_github": "2026-11-19",
     "consulta_github_nota": "Estrellas, SPDX y último push leídos el 19 de noviembre de 2026 vía la API de GitHub. Los horarios de push en este JSON están en UTC; en el README se convierten a America/Argentina/Salta (UTC-3).",
-    "total_sitios": 40,
+    "total_sitios": 41,
     "ya_en_componentes": 8,
-    "nuevos": 32,
+    "nuevos": 33,
     "ya_en_repos_referencia_solo": [
       "react-bits"
     ],
@@ -26,7 +26,8 @@
       "API de GitHub (estrellas, licencia SPDX o LICENSE.md leída, último push)",
       "Reddit: r/shadcn y r/Frontend (nov 2025–feb 2026)",
       "Posts en X de 2025-06 a 2026-11 (listas de @orcdev, @21st_dev, @naymur_dev, entre otros)"
-    ]
+    ],
+    "novedades": "2026-11-30: UI Moments (guanmo-ai/ui-moments, estrellas leídas el 30/11/2026). Ver ../novedades/2026-11-30.md"
   },
   "categorias": [
     {
@@ -1189,6 +1190,56 @@
       "ya_en_repos_referencia": false,
       "categorias_extra": [],
       "licencia_notas": null
+    },
+    {
+      "id": "ui-moments",
+      "nombre": "UI Moments",
+      "categoria": "componentes-animados",
+      "link_oficial": "https://guanmo-ai.github.io/ui-moments/",
+      "repo": "https://github.com/guanmo-ai/ui-moments",
+      "estrellas": 310,
+      "licencia": "MIT para el código del proyecto; el código y las fuentes de terceros conservan su licencia (CREDITS.md)",
+      "ultimo_push_utc": "2026-11-28T07:20:00Z",
+      "stack": [
+        "HTML/CSS/JS autónomo",
+        "JSX (loaders)",
+        "ejemplos sobre librerías open source"
+      ],
+      "instalacion": "Sin CLI. Botón Copy prompt en cada tarjeta (link, archivo fuente e instrucciones locales); algunos controles se bajan como HTML autónomo offline.",
+      "estado": "activo",
+      "mejor_para": [
+        "una microinteracción con física o feedback distinta de la de siempre (switch, dial, mantener para confirmar, botón de copiar)",
+        "estudiar cómo se arma el feedback antes de pasarlo a los tokens del proyecto"
+      ],
+      "evitar_en": [
+        "pegar varias en la misma vista",
+        "reemplazar un input nativo accesible por un control con física",
+        "asumir MIT para los ejemplos que vienen de otras librerías"
+      ],
+      "destacados": [
+        {
+          "nombre": "Controles originales",
+          "url": "https://guanmo-ai.github.io/ui-moments/gallery/originals/index.html"
+        },
+        {
+          "nombre": "Gestos y física",
+          "url": "https://guanmo-ai.github.io/ui-moments/gallery/originals/gestures.html"
+        },
+        {
+          "nombre": "Feedback de acciones",
+          "url": "https://guanmo-ai.github.io/ui-moments/gallery/originals/actions.html"
+        },
+        {
+          "nombre": "Inputs de formulario",
+          "url": "https://guanmo-ai.github.io/ui-moments/gallery/originals/inputs.html"
+        }
+      ],
+      "notas": "Mantenida por Guanmo (观默). Repo creado el 26/11/2026; 310 estrellas y 40 forks al 30/11/2026 (GitHub API). 144 trabajos en la galería principal y 181 ejemplos más, según el README. Sumada en novedades/2026-11-30.md.",
+      "ya_en_componentes": false,
+      "ya_en_repos_referencia": false,
+      "categorias_extra": [],
+      "licencia_notas": "Revisar CREDITS.md antes de copiar un ejemplo basado en otra librería.",
+      "agregado": "2026-11-30"
     },
     {
       "id": "shadcnblocks",

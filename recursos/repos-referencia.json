@@ -5,7 +5,7 @@
     "consultado_label": "19 de noviembre de 2026, 10:45 hora de Salta (UTC-3)",
     "fuente_numeros": "GitHub API (search_repositories / get_repository) el 19 de noviembre de 2026. Estrellas, last push y licencia no están inventados.",
     "criterio": "Solo repos y herramientas que no estaban ya en los JSON ni en el markdown de /workspace/frontend-design-kit. Cruzado por nombre y URL.",
-    "total_incluidos": 41,
+    "total_incluidos": 42,
     "total_descartados_duplicados": 27,
     "top_8": [
       "anthropics-skills",
@@ -19,7 +19,7 @@
     ],
     "licencias_aviso": "No copiar de forma literal contenido de licencias no permisivas, sin SPDX, CC-BY sin atribución, o identidades de marca (aunque el wrapper sea MIT). Resumir y linkear.",
     "minado": "2026-11-20: los 8 top se minaron; ver recursos/minado-repos.md",
-    "novedades": "2026-11-23: diego3g/craft (estrellas leídas el 23/11/2026). Ver ../novedades/2026-11-23.md"
+    "novedades": "2026-11-23: diego3g/craft (estrellas leídas el 23/11/2026). Ver ../novedades/2026-11-23.md | 2026-11-30: jakubkrehel/outtrue (estrellas leídas el 30/11/2026). Ver ../novedades/2026-11-30.md"
   },
   "descartados_ya_en_designweb": [
     {
@@ -1333,6 +1333,37 @@
       "pushed_at_precision": "datetime",
       "mine_first_rank": null,
       "agregado": "2026-11-23"
+    },
+    {
+      "id": "outtrue",
+      "name": "jakubkrehel/outtrue",
+      "url": "https://github.com/jakubkrehel/outtrue",
+      "category": "skills-agentes",
+      "category_label": "Skills y reglas para agentes",
+      "stars": 120,
+      "pushed_at": "2026-11-29T20:32:02Z",
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_caveat": null,
+      "what": "Reglas de Oxlint que mantienen el código dentro del design system (React + Tailwind v4; las de imports, componentes y atributos sirven con cualquier estilo). Cada error nombra el arreglo para que agente y persona lo corrijan en la misma pasada. Configs base (3 reglas), recommended (15) y all (24): no-raw-values, semantic-tokens-only, no-rebuilt-primitives, closed-variants, no-theme-overrides, icon-button-label, entre otras. withBaseline deja pasar las violaciones existentes y solo falla con las nuevas.",
+      "take": "Mapear sus reglas contra anti-patrones/checklist-revision.md (tokens en vez de hex sueltos, primitivas en vez de botones crudos, botón de ícono con aria-label) y sugerir correrlo con withBaseline al cerrar un restyling en skills/frontend-design/restyling.md. No reemplaza la revisión visual.",
+      "folders": [
+        "anti-patrones/",
+        "skills/",
+        "tokens/"
+      ],
+      "mine_first": false,
+      "notes": "Creado el 24/11/2026 00:48 hora de Salta; 120 estrellas y 0 forks al 30/11/2026 (GitHub API). Paquete npm outtrue publicado el 24/11/2026, versión 0.3.0 el 29/11/2026. Autor: Jakub Krehel. Sumado en novedades/2026-11-30.md.",
+      "sources": [
+        "GitHub API (GET /repos/jakubkrehel/outtrue, 30/11/2026)",
+        "README del repo",
+        "registry.npmjs.org/outtrue"
+      ],
+      "pushed_at_utc": "2026-11-29T20:32:02Z",
+      "pushed_at_salta": "2026-11-29 17:32",
+      "pushed_at_precision": "datetime",
+      "mine_first_rank": null,
+      "agregado": "2026-11-30"
     }
   ]
 }

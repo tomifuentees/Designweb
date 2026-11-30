@@ -79,6 +79,7 @@ URLs comprobadas el 19 de noviembre de 2026. Donde el GET devolvió antibot (403
 | Layers | [layers.to](https://layers.to/) | 200 | Comunidad de archivos y tincadas; no es prueba de producción |
 | Saaspo | [saaspo.com](https://saaspo.com/) | **429** (vivo) | SaaS y dashboards; citado en listas de 2026 (p. ej. un hilo de @pat_baranowski, 9 de julio de 2026). Reintentar si rate-limitea |
 | Design Spells | [designspells.com](https://www.designspells.com/) | **429** (vivo) | Microdetalles de interfaz; reintentar |
+| UI style guides (Aresluna) | [aresluna.org/ui-style-guides](https://aresluna.org/ui-style-guides/) | 200 | Archivo de Marcin Wichary con 86 guías de interfaz (HIG) de empresas, de principios de los 80 a hoy: Amiga, Android y Material, BeOS, BlackBerry, OSF/Motif y más, en PDF, espejos y Wayback. Fechado el 26/11/2026 en la página ([Hacker News](https://news.ycombinator.com/item?id=50649834), 458 puntos al 30/11/2026). Para producto: ver cómo cada plataforma resolvió diálogos, menús, densidad y estados antes de inventar un patrón. No es una galería de landings. Sumada en la [novedad del 30/11/2026](../novedades/2026-11-30.md) |
 | Dribbble | [dribbble.com](https://dribbble.com/) | no se re-curleó acá; en estilos dio 202 | Exploración, **no** prueba de que un look esté en producción |
 
 Godly, como nombre, quedó atrás: no lo uses como URL canónica. UI Movement aparece en listas de Twitter de 2026; **no se verificó un URL estable en esta pasada**, así que no se cita como galería activa.
