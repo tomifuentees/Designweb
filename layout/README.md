@@ -14,6 +14,7 @@ Foto del 19 de noviembre de 2026. Soporte de navegadores tomado de [web-features
 | [jerarquia-composicion.md](./jerarquia-composicion.md) | Escala, contraste, agrupación; F, layer-cake y Z con su evidencia; punto focal, alineación, equilibrio, Gestalt |
 | [responsive-fluido.md](./responsive-fluido.md) | Diseño intrínseco, `clamp()`, container queries, los primitivos de Every Layout en CSS moderno |
 | [patrones-layout.md](./patrones-layout.md) | 19 patrones con wireframe ASCII, proporción, CSS / Tailwind v4 y el error de la IA |
+| [vocabulario-prompts.md](./vocabulario-prompts.md) | Los 5 nombres de layout para pedirle a la IA (bento, split screen, masonry, hero full bleed, editorial asimétrico) con prompt, ejemplo y CSS |
 | [anti-patrones-layout.md](./anti-patrones-layout.md) | 18 tells de composición (`L-*`) y checklist de layout |
 | [layout.json](./layout.json) | Lo mismo, machine-readable, para la skill |
 | [fuentes-investigacion.md](./fuentes-investigacion.md) | Fuentes, con links y fechas |
