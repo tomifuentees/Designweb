@@ -846,5 +846,42 @@
     "L-densidad-mezclada",
     "L-romper-todo"
   ],
-  "checklist": "anti-patrones-layout.md#checklist-de-layout"
+  "checklist": "anti-patrones-layout.md#checklist-de-layout",
+  "vocabulario_prompts": {
+    "regla": "Pedirle a la IA el nombre del layout, no 'hacelo más lindo'.",
+    "fuente": "Video capa zero (TikTok), dic. 2026",
+    "ancla": "vocabulario-prompts.md",
+    "layouts": [
+      {
+        "slug": "bento-grid",
+        "prompt": "bento grid layout, rounded cards of different sizes",
+        "ejemplo": "Apple.com",
+        "css": "display:grid; grid-column/row span; gap; border-radius"
+      },
+      {
+        "slug": "split-screen",
+        "prompt": "split screen layout: image left, copy right",
+        "ejemplo": "Duolingo.com",
+        "css": "grid-template-columns:1fr 1fr"
+      },
+      {
+        "slug": "masonry",
+        "prompt": "masonry grid, staggered columns like Pinterest",
+        "ejemplo": "Unsplash.com",
+        "css": "display:grid-lanes (Safari 26.4+) o column-count + break-inside:avoid"
+      },
+      {
+        "slug": "hero-full-bleed",
+        "prompt": "full-bleed hero image with the headline on top",
+        "ejemplo": "Patagonia.com",
+        "css": "min-height:100svh; background-size:cover; overlay de contraste"
+      },
+      {
+        "slug": "editorial-asimetrico",
+        "prompt": "asymmetric editorial layout, broken grid, magazine style",
+        "ejemplo": "Squarespace (Borough Barber)",
+        "css": "grid-area solapadas / translate; mantener eje de lectura"
+      }
+    ]
+  }
 }
